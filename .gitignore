@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+models/
+node_modules/
+dist/
+traces/
+.env
+*.log
+.playwright/
+test-results/
+/SODX_*.pdf
+/SODX_*.ipynb
+/Transcripcion_*.pdf
